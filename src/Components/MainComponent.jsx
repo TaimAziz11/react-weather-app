@@ -31,7 +31,7 @@ import { useTranslation } from "react-i18next";
 //====Axios====
 import axios from "axios";
 
-const API_KEY = import.meta.env.VITE_WEATHER_API_KEY
+const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
 const Weather = {
   temperature: null,
@@ -102,7 +102,6 @@ const cityes = [
     long: "37.1612",
   },
 ];
-
 
 function MainComponent() {
   const { t, i18n } = useTranslation();
@@ -441,7 +440,7 @@ function MainComponent() {
                 </Typography>
 
                 <Typography className="weather-description">
-                  {cityWeather.description}
+                  {t(cityWeather.description)}
                 </Typography>
 
                 <Box className="feels-like">

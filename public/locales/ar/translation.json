@@ -12,6 +12,14 @@
     "Visibility": "مدى الرؤية",
     "As-Suwayda": "السويداء",
     "Damascus": "دمشق",
-    "Aleppo": "حلب"
-      
+    "Aleppo": "حلب",
+    "clear sky": "سماء صافية",
+    "few clouds": "بعض السحب",
+    "scattered clouds": "سحب متفرقة",
+    "broken clouds": "غيوم متفرقة",
+    "shower rain": "زخات مطر",
+    "rain": "ماطر",
+    "thunderstorm": "عاصفة رعدية",
+    "snow": "مثلج",
+    "mist": "ضباب"
 }

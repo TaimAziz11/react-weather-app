@@ -11,5 +11,14 @@
     "Visibility": "Visibility",
     "AS-Suwayda": "AS-Suwayda",
     "Damascus": "Damascus",
-    "Aleppo": "Aleppo"
+    "Aleppo": "Aleppo",
+    "clear sky": "clear sky",
+    "few clouds": "few clouds",
+    "scattered clouds": "scattered clouds",
+    "broken clouds": "broken clouds",
+    "shower rain": "shower rain",
+    "rain": "rain",
+    "thunderstorm": "thunderstorm",
+    "snow": "snow",
+    "mist": "mist"
 }
