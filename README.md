@@ -137,7 +137,7 @@ Follow these steps to run the project locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/react-weather-app.git
+git clone https://github.com/TaimAziz11/react-weather-app.git
 ```
 
 ### 2. Navigate to the Project Directory
