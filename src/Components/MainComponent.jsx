@@ -31,6 +31,8 @@ import { useTranslation } from "react-i18next";
 //====Axios====
 import axios from "axios";
 
+const API_KEY = import.meta.env.VITE_WEATHER_API_KEY
+
 const Weather = {
   temperature: null,
   description: "",
@@ -101,6 +103,7 @@ const cityes = [
   },
 ];
 
+
 function MainComponent() {
   const { t, i18n } = useTranslation();
 
@@ -140,7 +143,7 @@ function MainComponent() {
             params: {
               lat: city.lat,
               lon: city.long,
-              appid: "981bdc3997ba7e4ec68c926576ebf736",
+              appid: API_KEY,
               signal: controller.signal,
             },
           },
